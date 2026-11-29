@@ -311,7 +311,7 @@
     ctx.save(); if(shake>0.5) ctx.translate(px((Math.random()-0.5)*shake),px((Math.random()-0.5)*shake));
     for(const s of stars1){ ctx.fillStyle='#4a5588'; ctx.fillRect(px(s.x),px(s.y),s.s,s.s); }
     for(const s of stars2){ ctx.fillStyle='#aab8ff'; ctx.fillRect(px(s.x),px(s.y),s.s,s.s); }
-    for(const bl of bullets){ ctx.fillStyle='#eaffff'; ctx.fillRect(px(bl.x-1),px(bl.y-20),9,20); ctx.fillStyle='#3ce6ff'; ctx.fillRect(px(bl.x-1),px(bl.y-8),9,20); }
+    for(const bl of bullets){ ctx.fillStyle='#eaffff'; ctx.fillRect(px(bl.x-4),px(bl.y-20),9,20); ctx.fillStyle='#ff3ea5'; ctx.fillRect(px(bl.x-4),px(bl.y-8),9,12);}
     for(const eb of ebullets){ ctx.fillStyle='#ff3050'; ctx.fillRect(px(eb.x-4),px(eb.y-4),8,8); ctx.fillStyle='#ffb3c8'; ctx.fillRect(px(eb.x-2),px(eb.y-2),4,4); }
     for(const e of enemies) drawEnemy(e);
     if(boss) drawBoss();
